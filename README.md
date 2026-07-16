@@ -11,6 +11,7 @@ I build full-stack TypeScript on Cloudflare's edge and the practical infrastruct
 
 | Project | What it is |
 |---|---|
+| **[llm-gateway](https://github.com/builtbyai/llm-gateway)** | Per-model, **cache-aware** LLM cost attribution + an append-only usage ledger. Separates cache-creation from cache-read tokens with distinct multipliers — the detail most trackers get wrong by 5–10× on cached workloads. Typechecked, tested, CI. |
 | **[content-studio](https://github.com/builtbyai/content-studio)** | Cloudflare-native AI content pipeline: brief → generate → automated quality review → schedule, on Workers / D1 / R2 / AI Gateway. |
 | **[brand-app](https://github.com/builtbyai/brand-app)** | Cloudflare edge multi-agent studio — Workers AI, Vectorize, RAG over a brand vault, Queues + Durable Objects, a Hono API. |
 | **[workflow-orchestrator](https://github.com/builtbyai/workflow-orchestrator)** | Python ingestion→analysis pipeline for insurance-supplement triage, with a golden-set eval harness and a written failure taxonomy. |
